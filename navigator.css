@@ -1,0 +1,60 @@
+*{
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.topo{
+    padding-top: 100px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+body{
+    background-image: url(../SITE_DATA/img/coding_for_HTML_test.jpg);
+    background-size: cover;
+}
+.h1{
+    font-size: 60px;
+    color: aliceblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 20px;
+    letter-spacing: 5px;
+}
+
+a.ir{
+    background-color: blue;
+    color: aliceblue;
+    padding-top: 5px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 5px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+a.ir:hover{
+    background-color: aliceblue;
+    color: blue;
+    padding-top: 5px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 5px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+.apps{
+    text-align: center;
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 340px;
+    margin-right: 340px;
+}
+p.topo{
+    color: aliceblue;
+    font-weight: bold;
+}
+
+

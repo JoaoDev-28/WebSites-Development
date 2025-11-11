@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crie sua conta</title>
+    <link rel="stylesheet" href="criar_conta.css">
+</head>
+<body>
+    <div class="topo">
+    <p>
+<!-- H1 -->
+    <h1>Criar conta na plataforma</h1>
+    </div>
+<!-- MENU -->
+ <div class="menu">
+
+  <a href="menu.html">Página principal</a>
+  </div>
+    <div class="div2">
+<!-- ATTENTION -->
+    <br> <b style="color: rgb(255, 238, 0);">ATENÇÃO: Todas as perguntas deste formulário são obrigatórias. Preencha-o com atenção e mantenha a veracidade das informações.</b> <br> <br>
+<!-- FORMULÁRIO -->
+    <form>
+<!-- CAMPO_NOME -->
+        <label for="name">Qual é o seu nome?</label> <br>
+        <input type="text" placeholder="Digite aqui" id="name" required>
+<br><br><br>
+<!-- DATA_DE_NASCIMENTO -->
+        <label for="date_of_birth">Quando você nasceu?</label> <br>
+        <input type="text" placeholder="Digite sua data de nascimento" id="date_of_birth" required>
+<br><br><br>
+<!-- SEXO -->
+        Qual é o seu sexo? <br><br>
+        <input type="radio" id="men" name="sex">
+        <label for="men">Homem</label>
+<br>
+        <input type="radio" id="woman" name="sex">
+        <label for="woman">Mulher</label>
+<br><br><br>
+<!-- USER -->
+        <label for="user">Crie um nome de usuário:</label> <br>
+        <input type="text" placeholder="Digite aqui" id="user" required>
+<br><br><br>
+<!-- SENHA -->
+        <label for="password">Crie uma senha forte:</label> <br>
+        <input type="password" placeholder="Digite aqui" id="password" required>
+<br><br>
+<!-- EMAIL -->
+        <label for="imail">Seu melhor Email:</label><br>
+        <input type="email" id="imail" placeholder="Digite aqui" required>
+<br><br>
+<!-- PAÍSES DE ORIGEM -->
+<label for="países">Selecione seu país de origem:</label> <br>
+<select name="country" id="países" required>
+    <option selected disabled>Selecione um país</option>
+    <option value="Canadá">Canadá</option>
+    <option value="China">China</option>
+    <option value="Rússia">Rússia</option>
+    <option value="Estados Unidos">Estados Unidos</option>
+    <option value="Brasil">Brasil</option>
+    <option value="Austrália">Austrália</option>
+    <option value="Índia">Índia</option>
+    <option value="Paquistão">Paquistão</option>
+    <option value="Indonésia">Indonésia</option>
+    <option value="Outro">Outro</option>
+</select>
+<br><br>
+<!-- TEXT AREA -->
+    <label for="sobre">Escreva sobre você:</label><br><br>
+    <textarea name="conta" id="sobre" placeholder="Escreva aqui" required></textarea><br><br>
+<!-- terms and conditions -->   
+    <input type="checkbox" id="box" required>
+    <label for="box">Concordo com os Termos e Condições.</label><br><br>
+    <input type="submit" value="Criar Conta" required>
+    </form><br><br><br>
+<!-- voltar p ola mundo -->
+<a href="index.html" class="index">Voltar à página principal</a>
+</p>
+</div>
+</body>
+</html>
